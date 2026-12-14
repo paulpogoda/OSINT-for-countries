@@ -83,6 +83,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 
 ## Brazil
 - [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca)
+- [TeiaCNPJ - Brazilian company lookup (CNPJ)](https://teiacnpj.com.br/)
 
 ## Bulgaria
 - [OSINT Tools Bulgaria](https://github.com/LinaYorda/OSINT-Tools-Bulgaria)
